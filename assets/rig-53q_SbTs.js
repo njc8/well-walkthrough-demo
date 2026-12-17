@@ -1,4 +1,4 @@
-import{A as e,Dt as t,E as n,U as r,V as i,Wi as a,an as o,ar as s,fa as c,in as l,ir as u,j as d,jr as f,mr as p,or as m,qt as h,ro as g,sr as ee,ta as te,wn as ne}from"./three.core-DbXhRA8X.js";import{r as re,t as ie}from"./fetch-C457I6zu.js";import{a as _,n as v,o as y,r as ae}from"./units-D5R03jxl.js";import{a as oe}from"./timeline-8ii1wYF4.js";import{t as se}from"./rig-motion-CkpsKo_U.js";var b=76,ce=`
+import{A as e,Dt as t,E as n,U as r,V as i,Wi as a,an as o,ar as s,fa as c,in as l,ir as u,j as d,jr as f,mr as p,or as m,qt as h,ro as g,sr as ee,ta as te,wn as ne}from"./three.core-DbXhRA8X.js";import{i as re,t as ie}from"./fetch-CMp2X3aI.js";import{a as _,n as v,o as y,r as ae}from"./units-D5R03jxl.js";import{a as oe}from"./timeline-8ii1wYF4.js";import{t as se}from"./rig-motion-CkpsKo_U.js";var b=76,ce=`
 attribute vec4 aSurf, aTag;
 uniform vec4 uPart[ 228 ]; uniform vec4 uMin[ ${b/4} ], uTop[ ${b/4} ]; uniform float uPx;
 vec3 rigPoint( vec3 p ) {
