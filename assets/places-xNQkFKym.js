@@ -1,0 +1,1 @@
+import{s as e}from"./units-D5R03jxl.js";function t(t){let n=t.at(t.stages[0].mid),[r,i,a]=e(n.n,n.e,n.v);return[r+60,i+30,a]}export{t};

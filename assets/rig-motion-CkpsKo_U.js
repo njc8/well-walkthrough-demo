@@ -1,0 +1,1 @@
+import{i as e}from"./timeline-8ii1wYF4.js";import{a as t,o as n}from"./units-D5R03jxl.js";function r(r){let{start:i,end:a}=e.drive;return t(10,5,n(i,a,r))}export{r as t};

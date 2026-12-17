@@ -1,0 +1,98 @@
+{
+ "sandstone_mid": {
+  "layer": 0,
+  "tile": 120,
+  "relief": 6.8678,
+  "mean": 0.5046
+ },
+ "shale_mid": {
+  "layer": 1,
+  "tile": 120,
+  "relief": 4.8649,
+  "mean": 0.5351
+ },
+ "limestone_mid": {
+  "layer": 2,
+  "tile": 120,
+  "relief": 5.1638,
+  "mean": 0.4676
+ },
+ "dolomite_mid": {
+  "layer": 3,
+  "tile": 120,
+  "relief": 6.2152,
+  "mean": 0.4772
+ },
+ "evaporite_mid": {
+  "layer": 4,
+  "tile": 120,
+  "relief": 5.0174,
+  "mean": 0.4645
+ },
+ "organic_mid": {
+  "layer": 5,
+  "tile": 120,
+  "relief": 5.1286,
+  "mean": 0.4913
+ },
+ "sandstone_fine": {
+  "layer": 6,
+  "tile": 14,
+  "relief": 0.6552,
+  "mean": 0.5234
+ },
+ "shale_fine": {
+  "layer": 7,
+  "tile": 14,
+  "relief": 0.6277,
+  "mean": 0.517
+ },
+ "carbonate_fine": {
+  "layer": 8,
+  "tile": 14,
+  "relief": 0.7459,
+  "mean": 0.4996
+ },
+ "evaporite_fine": {
+  "layer": 9,
+  "tile": 14,
+  "relief": 0.4505,
+  "mean": 0.5073
+ },
+ "organic_fine": {
+  "layer": 10,
+  "tile": 14,
+  "relief": 0.6648,
+  "mean": 0.4903
+ },
+ "massive_macro": {
+  "layer": 11,
+  "tile": 1000,
+  "relief": 35.0795,
+  "mean": 0.4713
+ },
+ "slope_macro": {
+  "layer": 12,
+  "tile": 1000,
+  "relief": 27.6877,
+  "mean": 0.5191
+ },
+ "carbonate_macro": {
+  "layer": 13,
+  "tile": 1000,
+  "relief": 28.2747,
+  "mean": 0.4773
+ },
+ "evaporite_macro": {
+  "layer": 14,
+  "tile": 1000,
+  "relief": 33.6501,
+  "mean": 0.4992
+ },
+ "soil_mid": {
+  "layer": 15,
+  "tile": 30,
+  "relief": 2.0252,
+  "mean": 0.4826
+ }
+}
